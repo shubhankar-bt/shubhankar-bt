@@ -1,6 +1,6 @@
 ![MasterHead](https://user-images.githubusercontent.com/78974094/179299472-4eed3b15-7bbb-4d78-940f-911805046805.png)
 <h1 align="center">Hi 👋, I'm Shubhankar Das</h1>
-<h3 align="center">A passionate Android Developer from India</h3>
+<h3 align="center">A passionate Backend Developer from India</h3>
 <img align="right" alt="Coding" width="400" src="https://c.tenor.com/2uyENRmiUt0AAAAC/coding.gif"/>
 
 
@@ -8,9 +8,9 @@
 
 <p align="left"> <a href="https://twitter.com/shubhan09543075" target="blank"><img src="https://img.shields.io/twitter/follow/shubhan09543075?logo=twitter&style=for-the-badge" alt="shubhan09543075" /></a> </p>
 
-- 🔭 I’m currently working on **TrackYourMoney**
+- 🔭 I’m currently working With TCS in a SBI project as a **Java Backend Developer**
 
-- 🌱 I’m currently learning **MongoDB, Express, Node.js, Dsa**
+- 🌱 I’m currently learning **Kafka, Kubernetes, System Design**
 
 - 👯 I’m looking to collaborate on **TrackYourMoney**
 
@@ -20,7 +20,7 @@
 
 - 📝 I regularly write articles on [GeeksforGeeks](GeeksforGeeks)
 
-- 💬 Ask me about **Android, Dsa**
+- 💬 Ask me about **Backend, JAva, Springboot, Android, Dsa**
 
 - 📫 How to reach me **shubhankar.developer.kgec@gmail.com**
 

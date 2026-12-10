@@ -70,7 +70,7 @@ I also contribute to technical design, code reviews and implementation guidance 
 ## GitHub activity
 
 <p align="center">
-  <img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=shubhankar-bt&show_icons=true&hide_border=true&theme=transparent">
+  <img alt="GitHub statistics" src="./assets/github-stats.svg">
 </p>
 <p align="center">
   <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=shubhankar-bt&hide_border=true&theme=transparent">

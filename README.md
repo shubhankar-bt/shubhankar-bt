@@ -57,7 +57,6 @@ I also contribute to technical design, code reviews and implementation guidance 
 | --- | --- | --- |
 | [FinGenieNxt](https://github.com/shubhankar-bt/FinGenieNxt) | Personal expense tracker with authentication, expense management and spending analytics | Kotlin, Compose, Firebase, MVVM |
 | [DSA](https://github.com/shubhankar-bt/DSA) | Data structures and algorithms repository | Problem solving |
-| [LeetCode solutions](https://github.com/shubhankar-bt/leetcode_new_sol) | Coding practice repository | Algorithms |
 
 [Explore all public repositories](https://github.com/shubhankar-bt?tab=repositories)
 

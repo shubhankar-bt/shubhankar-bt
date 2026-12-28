@@ -16,6 +16,15 @@ I'm exploring **Spring AI** for AI-powered Java applications. My current design 
 
 🎓 **Kalyani Government Engineering College** · B.Tech in Information Technology · 2020–2024
 
+## Engineering highlights
+
+| | What I built at work |
+| --- | --- |
+| ⚡ **Bulk processing** | Shortened large batch jobs by processing independent chunks in parallel and grouping database writes with JDBC batching. I also used Hibernate `JOIN FETCH` to eliminate repeated queries when loading related records. |
+| 🔀 **Load balancing** | Built an application-level load balancer for LDAP authentication. It discovers servers through DNS, checks their health and routes login requests to available servers when one fails. |
+| 🔐 **Authentication** | Moved OTP delivery off the login request path with Apache Kafka. A separate consumer handles delivery so the authentication service can respond without waiting for the messaging provider. |
+| 🧩 **Reusable workflows** | Designed a shared approval engine using the Strategy pattern. Teams can add business rules for a new workflow while reusing the same submission, approval and rejection logic. |
+
 ## Technology stack
 
 <p align="center">
@@ -65,19 +74,7 @@ I'm exploring **Spring AI** for AI-powered Java applications. My current design 
 </tr>
 </table>
 
-## Engineering notes
-
-### Five requests, one session
-
-When several browser tabs try to refresh a session at once, they can all present the same token. In **JNS Study Bangla**, I used a database transaction to ensure that only one request could exchange that token.
-
-| Concurrent requests | Successful refresh | Rejected reuses | Profile after refresh |
-| :---: | :---: | :---: | :---: |
-| **5** | **1** × HTTP 200 | **4** × HTTP 401 | **HTTP 200** |
-
-The last check mattered. It confirmed that the successful request still had a working session after the other four were rejected in the local test.
-
-[Follow the authentication sequence →](https://github.com/shubhankar-bt/jns-study#session-lifecycle)
+## Applied GenAI with Spring AI
 
 ### How I'd verify a deadline change
 
